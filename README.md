@@ -19,9 +19,9 @@ Auto-records **Google Meet**, **Zoom**, and **Microsoft Teams** with zero virtua
 
 <a id="demo"></a>
 
-[![Personal Assistant: macOS meeting recorder and note-taker demo](docs/assets/demo-poster.jpg)](docs/assets/demo.mp4)
+[![Personal Assistant: macOS meeting recorder and note-taker demo](docs/assets/demo.gif)](https://crimeacs.github.io/personal-assistant/)
 
-[Watch the 60-second demo](docs/assets/demo.mp4) · [Captions](docs/assets/demo.vtt)
+**[▶ Watch the 60-second narrated demo with audio & captions](https://crimeacs.github.io/personal-assistant/)** · [Download MP4](https://github.com/crimeacs/personal-assistant/raw/main/docs/assets/demo.mp4) · [Captions (WebVTT)](docs/assets/demo.vtt)
 
 ---
 
