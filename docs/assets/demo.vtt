@@ -1,19 +1,19 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:07.396
-Personal Assistant: a free, native Mac menu bar app that records your meetings and turns every call into a searchable Markdown note.
+00:00:00.400 --> 00:00:07.040
+Every week, your best engineering decisions happen on calls — and vanish the second you hang up.
 
-00:00:07.546 --> 00:00:19.045
-Auto-records Google Meet, Zoom, and Teams via ScreenCaptureKit (no virtual audio driver) with live dual-channel transcription.
+00:00:07.690 --> 00:00:22.170
+Personal Assistant sits quietly in your Mac menu bar. The moment Google Meet, Zoom, or Teams goes live, ScreenCaptureKit records both sides cleanly — zero virtual audio drivers.
 
-00:00:19.195 --> 00:00:32.028
-Scribe v2 diarization + echo cancellation, then zero-API-key summaries via `claude -p` on your existing Claude subscription.
+00:00:22.820 --> 00:00:33.380
+Live dual-channel captions stream as you talk. After stop, Scribe v2 diarizes every speaker and strips echo from your mic automatically.
 
-00:00:32.178 --> 00:00:42.168
-Writes `type: meeting` Markdown notes straight to ~/Documents/claude-notes/meetings/ — never overwriting your edits.
+00:00:34.030 --> 00:00:44.590
+Then Claude CLI distills the title, decisions, and action items on your existing Claude subscription — no extra API key, no cloud lock-in.
 
-00:00:42.318 --> 00:00:53.224
-Pairs seamlessly with claude-note: Claude Code recalls meeting decisions automatically before acting.
+00:00:45.240 --> 00:00:59.880
+One clean Markdown note lands in your Obsidian vault, auto-named from Google Calendar. So when you ask Claude Code about Redis tomorrow, claude-note recalls your meeting decision before a single line is written.
 
-00:00:53.374 --> 00:01:00.937
-Install in one command: bash Install.sh — MIT licensed, native macOS 15+, free companion to claude-note.
+00:01:00.530 --> 00:01:07.010
+Calls in. Searchable memory out. Free, MIT-licensed, and ready in one command.
